@@ -1,0 +1,279 @@
+{
+  "format": "mcuviewer-project",
+  "schema_version": 3,
+  "app_version": "1.4.0",
+  "id": "a275066e-25aa-4f03-afef-046901831114",
+  "elf": {
+    "path": "build_F446RE/STM32F446RE.elf"
+  },
+  "viewer": {
+    "sample_frequency_hz": 100
+  },
+  "trace": {
+    "channels": [
+      {
+        "name": "CH0"
+      },
+      {
+        "name": "CH1"
+      },
+      {
+        "name": "CH2"
+      },
+      {
+        "name": "CH3"
+      },
+      {
+        "name": "CH4"
+      },
+      {
+        "name": "CH5"
+      },
+      {
+        "name": "CH6"
+      },
+      {
+        "name": "CH7"
+      },
+      {
+        "name": "CH8"
+      },
+      {
+        "name": "CH9"
+      }
+    ]
+  },
+  "machine": {
+    "viewer_probe_serial": "0669FF3833554B3043165725"
+  },
+  "variables": [
+    {
+      "name": "cycles_done",
+      "address": "0x2000003A",
+      "type": "u8",
+      "color": "#845B6ED4"
+    },
+    {
+      "name": "cyclic_time_ms",
+      "address": "0x2000000C",
+      "type": "u32",
+      "color": "#162C86BB"
+    },
+    {
+      "name": "led1_ind_state",
+      "address": "0x2000003D",
+      "type": "u8",
+      "color": "#F67A847E"
+    },
+    {
+      "name": "led2_ind_state",
+      "address": "0x2000003C",
+      "type": "u8",
+      "color": "#54409979"
+    },
+    {
+      "name": "led3_ind_state",
+      "address": "0x2000003B",
+      "type": "u8",
+      "color": "#E883EC9E"
+    },
+    {
+      "name": "led_load_state",
+      "address": "0x2000003E",
+      "type": "u8",
+      "color": "#CA64242F"
+    },
+    {
+      "name": "pause_time_ms",
+      "address": "0x20000008",
+      "type": "u32",
+      "color": "#B5B06922"
+    },
+    {
+      "name": "pot_value",
+      "address": "0x20000040",
+      "type": "u16",
+      "color": "#0537F36E"
+    },
+    {
+      "name": "repeat_count",
+      "address": "0x20000004",
+      "type": "u8",
+      "color": "#E728113D"
+    },
+    {
+      "name": "selected_param",
+      "address": "0x20000042",
+      "type": "u8",
+      "color": "#058EA7F8"
+    },
+    {
+      "name": "setup_mode",
+      "address": "0x20000044",
+      "type": "u8",
+      "color": "#CE3A17A2"
+    },
+    {
+      "name": "short_time_ms",
+      "type": "u32",
+      "color": "#5C02D292"
+    },
+    {
+      "name": "single_time_ms",
+      "address": "0x20000010",
+      "type": "u32",
+      "color": "#EF35AB74"
+    },
+    {
+      "name": "sys_enabled",
+      "address": "0x20000014",
+      "type": "u8",
+      "color": "#D9B51C79"
+    },
+    {
+      "name": "work_mode",
+      "address": "0x20000043",
+      "type": "u8",
+      "color": "#9A3C16D5"
+    }
+  ],
+  "groups": [
+    {
+      "name": "new sampling group",
+      "plots": [
+        {
+          "name": "new plot",
+          "y_axis": {
+            "autofit_on_start": false,
+            "limits_enabled": true,
+            "max": 10.0
+          },
+          "series": [
+            {
+              "variable": "cycles_done"
+            },
+            {
+              "variable": "selected_param"
+            },
+            {
+              "variable": "setup_mode"
+            },
+            {
+              "variable": "sys_enabled"
+            },
+            {
+              "variable": "work_mode"
+            }
+          ]
+        },
+        {
+          "name": "new plot0",
+          "y_axis": {
+            "autofit_on_start": false,
+            "limits_enabled": true,
+            "min": -0.20000000298023224,
+            "max": 1.2000000476837158
+          },
+          "series": [
+            {
+              "variable": "led_load_state"
+            }
+          ]
+        },
+        {
+          "name": "new plot1",
+          "y_axis": {
+            "autofit_on_start": false,
+            "limits_enabled": true,
+            "min": -0.20000000298023224,
+            "max": 1.2000000476837158
+          },
+          "series": [
+            {
+              "variable": "led1_ind_state"
+            },
+            {
+              "variable": "led2_ind_state"
+            },
+            {
+              "variable": "led3_ind_state"
+            }
+          ]
+        },
+        {
+          "name": "new plot2",
+          "y_axis": {
+            "autofit_on_start": false,
+            "limits_enabled": true,
+            "max": 10500.0
+          },
+          "series": [
+            {
+              "variable": "cyclic_time_ms"
+            },
+            {
+              "variable": "pause_time_ms"
+            },
+            {
+              "variable": "pot_value"
+            },
+            {
+              "variable": "repeat_count"
+            },
+            {
+              "variable": "short_time_ms"
+            },
+            {
+              "variable": "single_time_ms"
+            }
+          ]
+        },
+        {
+          "name": "new plot3",
+          "type": "table",
+          "series": [
+            {
+              "variable": "cyclic_time_ms"
+            },
+            {
+              "variable": "pause_time_ms"
+            },
+            {
+              "variable": "pot_value"
+            },
+            {
+              "variable": "repeat_count"
+            },
+            {
+              "variable": "short_time_ms"
+            },
+            {
+              "variable": "single_time_ms"
+            }
+          ]
+        },
+        {
+          "name": "new plot4",
+          "type": "table",
+          "series": [
+            {
+              "variable": "cycles_done"
+            },
+            {
+              "variable": "selected_param"
+            },
+            {
+              "variable": "setup_mode"
+            },
+            {
+              "variable": "sys_enabled"
+            },
+            {
+              "variable": "work_mode"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
