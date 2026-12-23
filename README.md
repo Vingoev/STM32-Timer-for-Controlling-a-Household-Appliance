@@ -45,7 +45,7 @@
 | Файл | Назначение |
 |---|---|
 | [`main.c`](Core/Src/main.c) | Режимы и управление нагрузкой |
-| [`init.c`, `init.h`](Core/Src/init.c) | Тактирование, порты, АЦП, прерывания, SysTick |
+| [`init.c`](Core/Src/init.c), [`init.h`](Core/Inc/init.h) | Тактирование, порты, АЦП, прерывания, SysTick |
 | [`it_handlers.c`](Core/Src/it_handlers.c) | Обработчики SysTick и EXTI9_5 |
 
 ## Сборка и прошивка
